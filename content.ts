@@ -106,7 +106,7 @@ export const content: Content = {
       year: 2026,
       url: "https://github.com/catangrip/catangrip",
       description:
-        "A deep learning agent for four-player Settlers of Catan, built with three teammates for Stanford's CS230. It pairs a graph neural network with PPO fine-tuning and turn-level search, and wins 45% of games against three of the simulator's ValueFunction bots, where 25% is even strength.",
+        "A deep learning agent for four-player Settlers of Catan, built with my friends Ben, Deepro, and Erick for Stanford's CS230. It pairs a graph neural network with PPO fine-tuning and turn-level search, and wins 45% of games against three of the simulator's ValueFunction bots, where 25% is even strength.",
       tags: ["PyTorch", "Graph Neural Networks", "Reinforcement Learning", "AWS SageMaker"],
     },
     {
