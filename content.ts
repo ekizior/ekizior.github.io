@@ -4,7 +4,8 @@ import gravitas from "@/public/images/gravitas.png";
 import microfabrication from "@/public/images/microfabrication.jpg";
 import rockysMysteryDungeon from "@/public/images/rockys-mystery-dungeon.png";
 
-export type Period = { start: number; end?: number | "Present" };
+// `label` overrides the displayed text (e.g. "Apr–Jun 2026") for entries that need month precision.
+export type Period = { start: number; end?: number | "Present"; label?: string };
 
 export type ProfileLink = { label: string; href: string };
 
@@ -60,19 +61,19 @@ export const content: Content = {
     { label: "Email", href: "mailto:kiziorerik@gmail.com" },
   ],
   about:
-    "I'm an electrical engineering master's student at Stanford who works across the stack, from agentic AI systems down to RTL. This summer at Meta I built an AI platform that triages product signals for Instagram. The summer before, at Amazon, I built a generative-AI engine that automates security threat reviews. At Stanford's Tambe Lab I research hardware for machine learning. At Berkeley I spent two years teaching data structures, most recently leading a 48-person staff for an 800+ student course. I care about systems that are measurable, reliable, and easy for the next engineer to pick up.",
+    "I'm an electrical engineering master's student at Stanford who works across the stack, from agentic AI systems down to RTL. This summer at Meta I built an AI platform that triages product signals for Instagram. Before that, I spent spring quarter in Stanford's Tambe Lab designing one layer of a chiplet interconnect in high-level synthesis (HLS). The previous summer, at Amazon, I built a generative-AI engine that automates security threat reviews. At Berkeley I spent two years teaching data structures, most recently leading a 48-person staff for an 800+ student course. I care about systems that are measurable, reliable, and easy for the next engineer to pick up.",
   experience: [
-    {
-      role: "Graduate Researcher",
-      org: "Stanford University, Tambe Lab",
-      period: { start: 2026, end: "Present" },
-      note: "Computer architecture research on hardware systems for machine learning.",
-    },
     {
       role: "Software Engineer Intern",
       org: "Meta, Instagram Metrics",
       period: { start: 2026 },
       note: "Designed and shipped an agentic AI platform (Hack, React) that classifies UI-detected signals into Instagram's metric catalog. It reached ~14% higher coverage than human triage at ~98% precision and saves an estimated 152 engineer-hours per year.",
+    },
+    {
+      role: "Graduate Researcher",
+      org: "Stanford University, Tambe Lab",
+      period: { start: 2026, label: "Apr–Jun 2026" },
+      note: "Spring-quarter research project. Designed the hardware for one layer of a chiplet interconnect using high-level synthesis (HLS).",
     },
     {
       role: "Software Development Engineer Intern",

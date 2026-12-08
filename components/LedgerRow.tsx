@@ -3,7 +3,10 @@ import type { Period } from "@/content";
 
 type LedgerRowProps = { heading: ReactNode; period: Period; children?: ReactNode };
 
-function PeriodLabel({ start, end }: Period) {
+function PeriodLabel({ start, end, label }: Period) {
+  if (label) {
+    return <time dateTime={String(start)}>{label}</time>;
+  }
   if (end === undefined || end === start) {
     return <time dateTime={String(start)}>{start}</time>;
   }
