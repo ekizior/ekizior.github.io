@@ -61,7 +61,7 @@ export const content: Content = {
     { label: "Email", href: "mailto:kiziorerik@gmail.com" },
   ],
   about:
-    "I'm an electrical engineering master's student at Stanford who works across the stack, from agentic AI systems down to RTL. This summer at Meta I built an AI platform that triages product signals for Instagram. This year I also designed hardware for a chiplet interconnect research project in Stanford's Tambe Lab. The previous summer, at Amazon, I built a generative-AI engine that automates security threat reviews. At Berkeley I spent two years teaching data structures, most recently leading a 48-person staff for an 800+ student course. I care about systems that are measurable, reliable, and easy for the next engineer to pick up.",
+    "I'm an electrical engineering master's student at Stanford. I work across the stack, from agentic AI systems down to digital hardware design. Lately I've been really enjoying building projects around my favorite pastimes.",
   experience: [
     {
       role: "Software Engineer Intern",
@@ -101,6 +101,22 @@ export const content: Content = {
     },
   ],
   projects: [
+    {
+      title: "CatanGRIP",
+      year: 2026,
+      url: "https://github.com/catangrip/catangrip",
+      description:
+        "A deep learning agent for four-player Settlers of Catan, built with three teammates for Stanford's CS230. It pairs a graph neural network with PPO fine-tuning and turn-level search, and wins 45% of games against three of the simulator's ValueFunction bots, where 25% is even strength.",
+      tags: ["PyTorch", "Graph Neural Networks", "Reinforcement Learning", "AWS SageMaker"],
+    },
+    {
+      title: "Learning to Draft in Slay the Spire 2",
+      year: 2026,
+      url: "https://github.com/ekizior/expect-a-fight",
+      description:
+        "A solo research project for Stanford's AA228 that tests whether imitation learning, PPO, and critic-free policy gradients borrowed from LLM RL can pick cards better than a strong existing agent. None did across 2,000 paired seeds, and a forked-playout study showed why: at close-call picks, the options barely differ in value.",
+      tags: ["PyTorch", "Reinforcement Learning", "Imitation Learning", "Slurm"],
+    },
     {
       title: "Gravitas",
       year: 2024,
