@@ -61,7 +61,7 @@ export const content: Content = {
     { label: "Email", href: "mailto:kiziorerik@gmail.com" },
   ],
   about:
-    "I'm an electrical engineering master's student at Stanford who works across the stack, from agentic AI systems down to RTL. This summer at Meta I built an AI platform that triages product signals for Instagram. Before that, I spent spring quarter in Stanford's Tambe Lab designing one layer of a chiplet interconnect in high-level synthesis (HLS). The previous summer, at Amazon, I built a generative-AI engine that automates security threat reviews. At Berkeley I spent two years teaching data structures, most recently leading a 48-person staff for an 800+ student course. I care about systems that are measurable, reliable, and easy for the next engineer to pick up.",
+    "I'm an electrical engineering master's student at Stanford who works across the stack, from agentic AI systems down to RTL. This summer at Meta I built an AI platform that triages product signals for Instagram. This year I also designed hardware for a chiplet interconnect research project in Stanford's Tambe Lab. The previous summer, at Amazon, I built a generative-AI engine that automates security threat reviews. At Berkeley I spent two years teaching data structures, most recently leading a 48-person staff for an 800+ student course. I care about systems that are measurable, reliable, and easy for the next engineer to pick up.",
   experience: [
     {
       role: "Software Engineer Intern",
@@ -72,8 +72,8 @@ export const content: Content = {
     {
       role: "Graduate Researcher",
       org: "Stanford University, Tambe Lab",
-      period: { start: 2026, label: "Apr–Jun 2026" },
-      note: "Spring-quarter research project. Designed the hardware for one layer of a chiplet interconnect using high-level synthesis (HLS).",
+      period: { start: 2026, label: "Apr–Aug 2026" },
+      note: "Designed hardware for a chiplet interconnect research project (SystemC, high-level synthesis).",
     },
     {
       role: "Software Development Engineer Intern",
