@@ -110,11 +110,11 @@ export const content: Content = {
       tags: ["PyTorch", "Graph Neural Networks", "Reinforcement Learning", "AWS SageMaker"],
     },
     {
-      title: "Learning to Draft in Slay the Spire 2",
+      title: "Expect a Fight",
       year: 2026,
       url: "https://github.com/ekizior/expect-a-fight",
       description:
-        "A solo research project for Stanford's AA228 that tests whether imitation learning, PPO, and critic-free policy gradients borrowed from LLM RL can pick cards better than a strong existing agent. None did across 2,000 paired seeds, and a forked-playout study showed why: at close-call picks, the options barely differ in value.",
+        "A solo research project for Stanford's AA228 on learning to draft cards in Slay the Spire 2. It tests whether imitation learning, PPO, and critic-free policy gradients borrowed from LLM RL can pick better than a strong existing agent. None did across 2,000 paired seeds, and a forked-playout study showed why: at close-call picks, the options barely differ in value.",
       tags: ["PyTorch", "Reinforcement Learning", "Imitation Learning", "Slurm"],
     },
     {
